@@ -14,7 +14,7 @@ A zero-dependency Node.js app that ranks the fastest-growing stocks on the **Rwa
 
 ---
 
-## For graders (temporary section)
+## For Sir Ian
 
 This project is submitted for marking. The SSH screen is the only hosted way to use it, so the access details are listed here for the grader. **I will delete this section and change the password once grades are released.**
 
