@@ -14,7 +14,7 @@ A zero-dependency Node.js app that ranks the fastest-growing stocks on the **Rwa
 
 ---
 
-What to try once connected:
+What to try once connected
 
 | Key | Action |
 | --- | --- |
